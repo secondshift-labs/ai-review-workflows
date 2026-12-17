@@ -283,7 +283,7 @@ jobs:
       - name: Review the pull request
         id: review
         if: steps.capture.outputs.skip != 'true'
-        uses: anthropics/claude-code-action@f3b070c88125d33dbae5653df5f143101d4ea9dc # v1.0.276
+        uses: anthropics/claude-code-action@d305b0f28abc435c6c13fb5a49abec683fbfc74f # v1.0.296
         with:
           # Without this the action finds no token and asks for an OIDC one instead, which this job
           # has no id-token permission for, so it fails before the reviewer starts.
